@@ -1,0 +1,195 @@
+<!-- Reproductor Pro-Angular para Cabecera con Redes Sociales -->
+<div id="radio-header-modern">
+  <div class="radio-bar-angular">
+    
+    <!-- Info de la Estación -->
+    <div class="radio-info-zone">
+      <div class="live-tag">
+        <div class="square-dot"></div>
+        <span>LIVE</span>
+      </div>
+      <div class="radio-text">
+        <h2 class="r-title">Global Radio Studio</h2>
+        <p class="r-subtitle">LA MEJOR MÚSICA EN VIVO</p>
+      </div>
+    </div>
+    
+    <!-- Controles Angulares y Redes Sociales -->
+    <div class="radio-controls-zone">
+      
+      <!-- Redes Sociales (Reemplaza los '#' con tus enlaces reales) -->
+      <div class="radio-social-links">
+        <a href="#" target="_blank" title="WhatsApp" class="social-icon">
+          <svg viewbox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.66.986 3.288 1.48 4.888 1.481 5.432 0 9.85-4.411 9.853-9.843.002-2.631-1.022-5.102-2.885-6.968C16.58 1.96 14.111.936 11.479.935 6.046.935 1.626 5.347 1.623 10.781c-.001 1.708.452 3.36 1.311 4.831L1.95 21.13l5.83l-1.133-.536z"/></path></svg>
+        </a>
+        <a href="#" target="_blank" title="Facebook" class="social-icon">
+          <svg viewbox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></path></svg>
+        </a>
+        <a href="#" target="_blank" title="Instagram" class="social-icon">
+          <svg viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></path></svg>
+        </a>
+      </div>
+
+      <audio id="audio-player-pro" src="https://stream.zeno.fm/zd9r4r1485quv"></audio>
+      
+      <!-- Botón Play Llamativo -->
+      <button onclick="togglePlayPro()" id="play-btn-pro" class="btn-play-callout">
+        <svg id="play-icon-pro" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"/></path></svg>
+        <svg id="pause-icon-pro" class="hidden-pro" viewbox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></path></svg>
+      </button>
+      
+      <!-- Volumen Angular -->
+      <div class="vol-control">
+        <svg viewbox="0 0 24 24" width="16" fill="#7C81AD"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z"/></path></svg>
+        <input type="range" id="vol-slider-pro" min="0" max="1" step="0.1" value="0.8" />
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<style>
+/* Configuración Base #1E2A5E */
+#radio-header-modern {
+  width: 100%;
+  padding: 10px 0;
+  font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.radio-bar-angular {
+  background-color: #1E2A5E;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  height: 70px;
+  border-left: 5px solid #ECB159; /* Detalle lateral llamativo */
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Información de Estación */
+.radio-info-zone {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 2;
+}
+
+.live-tag {
+  background: #ECB159;
+  color: #1E2A5E;
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.square-dot {
+  width: 6px;
+  height: 6px;
+  background: #1E2A5E;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+
+.r-title { margin: 0; font-size: 16px; letter-spacing: 1px; color: #FFFFFF; }
+.r-subtitle { margin: 0; font-size: 10px; color: #7C81AD; text-transform: uppercase; }
+
+/* Controles y Botón Llamativo */
+.radio-controls-zone {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  z-index: 2;
+}
+
+/* Sección Redes Sociales */
+.radio-social-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-right: 2px solid #2E3B70;
+  padding-right: 20px;
+}
+
+.social-icon svg {
+  width: 18px;
+  height: 18px;
+  fill: #7C81AD; /* Color grisáceo/azul base para que resalte más el play */
+  transition: fill 0.2s ease, transform 0.2s ease;
+}
+
+.social-icon:hover svg {
+  fill: #ECB159; /* Cambia a Oro en Hover */
+  transform: scale(1.1);
+}
+
+/* Botón Play Llamativo Rectangular */
+.btn-play-callout {
+  background-color: #ECB159; 
+  border: none;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.btn-play-callout:hover {
+  background-color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(236, 177, 89, 0.4);
+}
+
+.btn-play-callout svg { width: 30px; fill: #1E2A5E; }
+
+/* Volumen */
+.vol-control { display: flex; align-items: center; gap: 10px; }
+
+#vol-slider-pro {
+  -webkit-appearance: none;
+  width: 100px;
+  height: 4px;
+  background: #2E3B70;
+  outline: none;
+  accent-color: #ECB159;
+}
+
+.hidden-pro { display: none; }
+
+/* Responsive Móvil: Se reorganiza para pantallas pequeñas */
+@media (max-width: 768px) {
+  .r-subtitle, .vol-control { display: none; }
+  .radio-bar-angular { padding: 0 15px; }
+  .radio-social-links { border-right: none; padding-right: 0; gap: 10px; }
+}
+</style>
+
+<script>
+const audioPro = document.getElementById('audio-player-pro');
+const playIconPro = document.getElementById('play-icon-pro');
+const pauseIconPro = document.getElementById('pause-icon-pro');
+
+function togglePlayPro() {
+  if (audioPro.paused) {
+    audioPro.play();
+    playIconPro.classList.add('hidden-pro');
+    pauseIconPro.classList.remove('hidden-pro');
+  } else {
+    audioPro.pause();
+    playIconPro.classList.remove('hidden-pro');
+    pauseIconPro.classList.add('hidden-pro');
+  }
+}
+
+document.getElementById('vol-slider-pro').addEventListener('input', (e) => {
+  audioPro.volume = e.target.value;
+});
+</script>
